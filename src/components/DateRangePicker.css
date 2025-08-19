@@ -1,0 +1,107 @@
+.date-range-picker {
+  background-color: #2a2a2a;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #404040;
+}
+
+.preset-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.preset-btn {
+  background-color: #1a1a1a;
+  color: #cccccc;
+  border: 1px solid #404040;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.preset-btn:hover {
+  background-color: #404040;
+  color: #ffffff;
+}
+
+.preset-btn.active {
+  background-color: #007acc;
+  color: #ffffff;
+  border-color: #007acc;
+}
+
+.custom-range {
+  border-top: 1px solid #404040;
+  padding-top: 16px;
+}
+
+.date-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.date-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.date-input-group label {
+  color: #cccccc;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.date-input-group input[type="date"] {
+  background-color: #1a1a1a;
+  border: 1px solid #404040;
+  border-radius: 4px;
+  padding: 10px 12px;
+  color: #ffffff;
+  font-size: 0.9rem;
+  transition: border-color 0.2s ease;
+}
+
+.date-input-group input[type="date"]:focus {
+  outline: none;
+  border-color: #007acc;
+  box-shadow: 0 0 0 2px rgba(0, 122, 204, 0.2);
+}
+
+/* Date input styling for different browsers */
+.date-input-group input[type="date"]::-webkit-calendar-picker-indicator {
+  background-color: #cccccc;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.date-input-group input[type="date"]::-webkit-inner-spin-button,
+.date-input-group input[type="date"]::-webkit-clear-button {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .preset-buttons {
+    justify-content: center;
+  }
+  
+  .preset-btn {
+    flex: 1;
+    min-width: 100px;
+    text-align: center;
+  }
+  
+  .date-inputs {
+    grid-template-columns: 1fr;
+  }
+  
+  .date-range-picker {
+    padding: 16px;
+  }
+}

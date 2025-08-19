@@ -1,0 +1,135 @@
+.data-manager-container {
+  background-color: #2a2a2a;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid #404040;
+}
+
+.data-manager-container h2 {
+  margin: 0 0 20px 0;
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.data-manager-container h3 {
+  margin: 0 0 12px 0;
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.backup-info {
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: #1a1a1a;
+  border-radius: 6px;
+  border: 1px solid #404040;
+}
+
+.backup-info p {
+  margin: 0 0 8px 0;
+  color: #cccccc;
+}
+
+.backup-dates {
+  margin-top: 8px;
+}
+
+.backup-dates span {
+  color: #cccccc;
+  font-size: 0.9rem;
+}
+
+.date-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.backup-date {
+  background-color: #007acc;
+  color: #ffffff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.export-section {
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: #1a1a1a;
+  border-radius: 6px;
+  border: 1px solid #404040;
+}
+
+.export-buttons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.export-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.export-btn.csv {
+  background-color: #4caf50;
+  color: #ffffff;
+}
+
+.export-btn.csv:hover {
+  background-color: #45a049;
+}
+
+.export-btn.json {
+  background-color: #ff9800;
+  color: #ffffff;
+}
+
+.export-btn.json:hover {
+  background-color: #f57c00;
+}
+
+.export-note {
+  margin: 0;
+  color: #888888;
+  font-size: 0.85rem;
+}
+
+.data-info {
+  padding: 16px;
+  background-color: #1a1a1a;
+  border-radius: 6px;
+  border: 1px solid #404040;
+}
+
+.data-info ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #cccccc;
+}
+
+.data-info li {
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .export-buttons {
+    flex-direction: column;
+  }
+  
+  .data-manager-container {
+    padding: 16px;
+  }
+}
